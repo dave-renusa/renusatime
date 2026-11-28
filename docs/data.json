@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated": "2026-11-20 23:40 UTC",
+    "generated": "2026-11-28 01:05 UTC",
     "year": 2026,
     "from": "2026-01-01",
-    "to": "2026-11-20",
+    "to": "2026-11-28",
     "people": [
       "Amber Clayton",
       "Ashley Hartman",
@@ -74,6 +74,7 @@
       "Ohio",
       "Pottawattamie",
       "Pronghorn",
+      "ROWE Communications",
       "Ren Business Development",
       "Ren Internal",
       "Ringgold Wind",
@@ -117,6 +118,7 @@
       "Oasis Digital",
       "Orsted",
       "Penzance",
+      "ROWE",
       "RWE",
       "Ranger Power",
       "Recurrent",
@@ -131,10 +133,1655 @@
       "Western Freedom",
       "ibV Energy"
     ],
-    "entry_count": 13787,
-    "total_hours": 26794.0
+    "entry_count": 14061,
+    "total_hours": 27409.5
   },
   "entries": [
+    {
+      "date": "2026-11-27",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Jeremy Jones",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-27",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Jeremy Jones",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-26",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Tom Schwarz",
+      "project": "Long Meadow Solar/Morgan County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Tom Schwarz",
+      "project": "Grandview Solar/Pueblo County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 2.25
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Tom Schwarz",
+      "project": "BESS",
+      "client": "AES",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Tom Schwarz",
+      "project": "Cattle Trail Solar",
+      "client": "ibV Energy",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Tom Schwarz",
+      "project": "Nye County, NV",
+      "client": "Clearway",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.75
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Chad Thompson",
+      "project": "Belvedere Tech Campus - Fredericksburg",
+      "client": "Highland Digital",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "John Wright",
+      "project": "Long Meadow Solar/Morgan County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "John Wright",
+      "project": "Grandview Solar/Pueblo County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "John Wright",
+      "project": "Cattle Trail Solar",
+      "client": "ibV Energy",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Chad Thompson",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 1.25
+    },
+    {
+      "date": "2026-11-25",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kate Peters",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kate Peters",
+      "project": "BESS",
+      "client": "AES",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kate Peters",
+      "project": "Nye County, NV",
+      "client": "Clearway",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kate Peters",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Dave D'Onofrio",
+      "project": "Walker Road Solar",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Dave D'Onofrio",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Dave D'Onofrio",
+      "project": "Rouget Road",
+      "client": "RWE",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Dave D'Onofrio",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Dave D'Onofrio",
+      "project": "SPC/HGP",
+      "client": "New Horizon",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Grace Lacke",
+      "project": "Gipper Solar",
+      "client": "Scout Clean Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.75
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Chad Thompson",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Gillian Kelahan",
+      "project": "ROWE Communications",
+      "client": "ROWE",
+      "hours": 1.25
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Gillian Kelahan",
+      "project": "BESS",
+      "client": "AES",
+      "hours": 2.25
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 3.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Amber Clayton",
+      "project": "Western Freedom",
+      "client": "Western Freedom",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Jeremy Jones",
+      "project": "Humboldt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Jeremy Jones",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 4.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Jeremy Jones",
+      "project": "Nye County, NV",
+      "client": "Clearway",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Grace Lacke",
+      "project": "Greenbelt",
+      "client": "RWE",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Grace Lacke",
+      "project": "Greenbelt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-25",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Tom Schwarz",
+      "project": "Long Meadow Solar/Morgan County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.25
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Tom Schwarz",
+      "project": "Grandview Solar/Pueblo County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Tom Schwarz",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Tom Schwarz",
+      "project": "Cattle Trail Solar",
+      "client": "ibV Energy",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Tom Schwarz",
+      "project": "Nye County, NV",
+      "client": "Clearway",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Kate Peters",
+      "project": "ROWE Communications",
+      "client": "ROWE",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Kate Peters",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 3.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Kate Peters",
+      "project": "Long Meadow Solar/Morgan County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Kate Peters",
+      "project": "Grandview Solar/Pueblo County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Kate Peters",
+      "project": "Gipper Solar",
+      "client": "Scout Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "John Wright",
+      "project": "Long Meadow Solar/Morgan County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "John Wright",
+      "project": "Grandview Solar/Pueblo County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Dave D'Onofrio",
+      "project": "Rouget Road",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Dave D'Onofrio",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Dave D'Onofrio",
+      "project": "Belvedere Tech Campus - Fredericksburg",
+      "client": "Highland Digital",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Chad Thompson",
+      "project": "Belvedere Tech Campus - Fredericksburg",
+      "client": "Highland Digital",
+      "hours": 2.25
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Chad Thompson",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Chad Thompson",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Chad Thompson",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Chad Thompson",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Jeremy Jones",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 4.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Jeremy Jones",
+      "project": "Nye County, NV",
+      "client": "Clearway",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Jeremy Jones",
+      "project": "Humboldt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 6.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Amber Clayton",
+      "project": "Western Freedom",
+      "client": "Western Freedom",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Gillian Kelahan",
+      "project": "ROWE Communications",
+      "client": "ROWE",
+      "hours": 0.25
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Joshua Hartke",
+      "project": "Ringgold Wind",
+      "client": "Steelhead",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Joshua Hartke",
+      "project": "Pottawattamie",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Joshua Hartke",
+      "project": "Humboldt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Joshua Hartke",
+      "project": "Greenbelt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Ben Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Ben Kelahan",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Ben Kelahan",
+      "project": "AA",
+      "client": "AA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Ben Kelahan",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Ben Kelahan",
+      "project": "FTP General",
+      "client": "Farm to Power",
+      "hours": 4.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Gillian Kelahan",
+      "project": "Western Freedom",
+      "client": "Western Freedom",
+      "hours": 1.25
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.25
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Grace Lacke",
+      "project": "Humboldt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Grace Lacke",
+      "project": "Gipper Solar",
+      "client": "Scout Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Grace Lacke",
+      "project": "Ringgold Wind",
+      "client": "Steelhead",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Grace Lacke",
+      "project": "Ringgold Wind",
+      "client": "Steelhead",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Gillian Kelahan",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 2.75
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Gillian Kelahan",
+      "project": "BESS",
+      "client": "AES",
+      "hours": 0.25
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-24",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Tom Schwarz",
+      "project": "Long Meadow Solar/Morgan County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Tom Schwarz",
+      "project": "Grandview Solar/Pueblo County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Tom Schwarz",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Tom Schwarz",
+      "project": "Nye County, NV",
+      "client": "Clearway",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Kate Peters",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Kate Peters",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Kate Peters",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Kate Peters",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "John Wright",
+      "project": "Long Meadow Solar/Morgan County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "John Wright",
+      "project": "Grandview Solar/Pueblo County, CO",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "John Wright",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Dave D'Onofrio",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Dave D'Onofrio",
+      "project": "Belvedere Tech Campus - Fredericksburg",
+      "client": "Highland Digital",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Dave D'Onofrio",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Dave D'Onofrio",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Dave D'Onofrio",
+      "project": "Training",
+      "client": "Arevon",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Jeremy Jones",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 4.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Jeremy Jones",
+      "project": "Nye County, NV",
+      "client": "Clearway",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Jeremy Jones",
+      "project": "Humboldt",
+      "client": "RWE",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Jeremy Jones",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Amber Clayton",
+      "project": "Western Freedom",
+      "client": "Western Freedom",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 6.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Coconino County Wind project",
+      "client": "AES",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Chad Thompson",
+      "project": "Belvedere Tech Campus - Fredericksburg",
+      "client": "Highland Digital",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Chad Thompson",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Marilyn Ihinger",
+      "project": "Ringgold Wind",
+      "client": "Steelhead",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Joshua Hartke",
+      "project": "Pottawattamie",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Joshua Hartke",
+      "project": "Humboldt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Joshua Hartke",
+      "project": "Greenbelt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Joshua Hartke",
+      "project": "Gipper Solar",
+      "client": "Scout Clean Energy",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ben Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ben Kelahan",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ben Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ben Kelahan",
+      "project": "Western Freedom",
+      "client": "Western Freedom",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ben Kelahan",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ben Kelahan",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ben Kelahan",
+      "project": "FTP General",
+      "client": "Farm to Power",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ben Kelahan",
+      "project": "AA",
+      "client": "AA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "Western Freedom",
+      "client": "Western Freedom",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 0.58
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.67
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.33
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Chad Thompson",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 4.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "ROWE Communications",
+      "client": "ROWE",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Cloudwalker Wind",
+      "client": "Enel",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.25
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Grace Lacke",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.25
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Grace Lacke",
+      "project": "Gipper Solar",
+      "client": "Scout Clean Energy",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Chad Thompson",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Chad Thompson",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 1.25
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "BESS",
+      "client": "AES",
+      "hours": 1.25
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-11-22",
+      "person": "Chad Thompson",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-22",
+      "person": "Ben Kelahan",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Kaylee Gibbs",
+      "project": "Green Sun Wind",
+      "client": "Steelhead",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Kaylee Gibbs",
+      "project": "Cloudwalker Wind",
+      "client": "Enel",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Kaylee Gibbs",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 3.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Kaylee Gibbs",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Marilyn Ihinger",
+      "project": "Greenbelt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Marilyn Ihinger",
+      "project": "Pottawattamie",
+      "client": "RWE",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Marilyn Ihinger",
+      "project": "Gipper Solar",
+      "client": "Scout Clean Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Marilyn Ihinger",
+      "project": "Greenbelt",
+      "client": "RWE",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Ben Kelahan",
+      "project": "Ren Business Development",
+      "client": "RenUSA",
+      "hours": 12.0
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Ben Kelahan",
+      "project": "Russell County",
+      "client": "Oasis Digital",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Ashley Hartman",
+      "project": "Coconino County Wind project",
+      "client": "AES",
+      "hours": 8.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Ashley Hartman",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-20",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
     {
       "date": "2026-11-20",
       "person": "Tom Schwarz",
@@ -407,6 +2054,76 @@
       "project": "Ren Internal",
       "client": "RenUSA",
       "hours": 1.75
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Marilyn Ihinger",
+      "project": "Humboldt",
+      "client": "RWE",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Marilyn Ihinger",
+      "project": "Gipper Solar",
+      "client": "Scout Clean Energy",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Ashley Hartman",
+      "project": "Cloudwalker Wind",
+      "client": "Enel",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Ashley Hartman",
+      "project": "Coconino County Wind project",
+      "client": "AES",
+      "hours": 9.5
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Ashley Hartman",
+      "project": "Coconino County Wind project",
+      "client": "AES",
+      "hours": 3.5
+    },
+    {
+      "date": "2026-11-19",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
     },
     {
       "date": "2026-11-19",
@@ -844,6 +2561,76 @@
     },
     {
       "date": "2026-11-18",
+      "person": "Marilyn Ihinger",
+      "project": "Pottawattamie",
+      "client": "RWE",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Marilyn Ihinger",
+      "project": "Ringgold Wind",
+      "client": "Steelhead",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Ashley Hartman",
+      "project": "Coconino County Wind project",
+      "client": "AES",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Ashley Hartman",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Ashley Hartman",
+      "project": "Cloudwalker Wind",
+      "client": "Enel",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 0.33
+    },
+    {
+      "date": "2026-11-18",
+      "person": "Ashley Hartman",
+      "project": "Coconino County Wind project",
+      "client": "AES",
+      "hours": 6.5
+    },
+    {
+      "date": "2026-11-18",
       "person": "Tom Schwarz",
       "project": "Ren Internal",
       "client": "RenUSA",
@@ -1201,6 +2988,76 @@
     },
     {
       "date": "2026-11-17",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Marilyn Ihinger",
+      "project": "Ringgold Wind",
+      "client": "Steelhead",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 4.5
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Ashley Hartman",
+      "project": "Cloudwalker Wind",
+      "client": "Enel",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Ashley Hartman",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 2.5
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Ashley Hartman",
+      "project": "Coconino County Wind project",
+      "client": "AES",
+      "hours": 1.5
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.42
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Ashley Hartman",
+      "project": "Coconino County Wind project",
+      "client": "AES",
+      "hours": 0.67
+    },
+    {
+      "date": "2026-11-17",
+      "person": "Ashley Hartman",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-17",
       "person": "Tom Schwarz",
       "project": "Long Meadow Solar/Morgan County, CO",
       "client": "Treaty Oak Clean Energy",
@@ -1349,8 +3206,8 @@
     {
       "date": "2026-11-17",
       "person": "Chad Thompson",
-      "project": "Butler County",
-      "client": "Bracewell",
+      "project": "Russell County",
+      "client": "Oasis Digital",
       "hours": 6.25
     },
     {
@@ -1533,7 +3390,7 @@
       "person": "Ashley Hartman",
       "project": "Harvest Hills",
       "client": "Steelhead",
-      "hours": 1.0
+      "hours": 1.5
     },
     {
       "date": "2026-11-17",
@@ -1576,6 +3433,69 @@
       "project": "Ren Business Development",
       "client": "RenUSA",
       "hours": 6.0
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 3.0
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 1.0
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Marilyn Ihinger",
+      "project": "Yellow Knight",
+      "client": "Longroad Energy",
+      "hours": 2.0
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Ashley Hartman",
+      "project": "Frigid Creek Solar/Mason County, WA",
+      "client": "Treaty Oak Clean Energy",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Ashley Hartman",
+      "project": "Harvest Hills",
+      "client": "Steelhead",
+      "hours": 0.75
+    },
+    {
+      "date": "2026-11-16",
+      "person": "Ashley Hartman",
+      "project": "Cloudwalker Wind",
+      "client": "Enel",
+      "hours": 0.42
     },
     {
       "date": "2026-11-16",
@@ -1897,7 +3817,7 @@
       "person": "Ashley Hartman",
       "project": "Harvest Hills",
       "client": "Steelhead",
-      "hours": 1.0
+      "hours": 3.0
     },
     {
       "date": "2026-11-16",
@@ -1918,7 +3838,7 @@
       "person": "Ashley Hartman",
       "project": "Cloudwalker Wind",
       "client": "Enel",
-      "hours": 1.42
+      "hours": 2.42
     },
     {
       "date": "2026-11-16",
@@ -96654,15 +98574,15 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 23390.0,
-      "remaining": -8390.0,
+      "spent": 24627.5,
+      "remaining": -9627.5,
       "actuals": {
         "2026-06": 125.0,
         "2026-07": 6767.5,
         "2026-08": 10012.5,
         "2026-09": 3900.0,
         "2026-10": 4412.5,
-        "2026-11": 23390.0
+        "2026-11": 24627.5
       },
       "daily": {
         "2026-06-30": 125.0,
@@ -96734,7 +98654,10 @@
         "2026-11-17": 375.0,
         "2026-11-18": 875.0,
         "2026-11-19": 757.5,
-        "2026-11-20": 187.5
+        "2026-11-20": 187.5,
+        "2026-11-23": 312.5,
+        "2026-11-24": 62.5,
+        "2026-11-25": 862.5
       }
     },
     {
@@ -96745,13 +98668,17 @@
       "unit": "$",
       "monthly": false,
       "budget": 5000.0,
-      "spent": 175.0,
-      "remaining": 4825.0,
+      "spent": 7525.75,
+      "remaining": -2525.75,
       "actuals": {
-        "2026-11": 175.0
+        "2026-11": 7525.75
       },
       "daily": {
-        "2026-11-17": 175.0
+        "2026-11-17": 663.25,
+        "2026-11-18": 1687.5,
+        "2026-11-19": 2925.0,
+        "2026-11-20": 1912.5,
+        "2026-11-23": 337.5
       },
       "before": 0.0
     },
@@ -96927,11 +98854,11 @@
       "unit": "$",
       "monthly": false,
       "budget": 15000.0,
-      "spent": 20050.0,
-      "remaining": -5050.0,
+      "spent": 20350.0,
+      "remaining": -5350.0,
       "actuals": {
         "2026-10": 19600.0,
-        "2026-11": 450.0
+        "2026-11": 750.0
       },
       "daily": {
         "2026-10-20": 300.0,
@@ -96942,7 +98869,8 @@
         "2026-10-27": 6150.0,
         "2026-10-28": 9200.0,
         "2026-10-29": 1800.0,
-        "2026-11-20": 450.0
+        "2026-11-20": 450.0,
+        "2026-11-23": 300.0
       },
       "before": 0.0
     },
@@ -96974,12 +98902,12 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 7925.0,
-      "remaining": 2075.0,
+      "spent": 8300.0,
+      "remaining": 1700.0,
       "actuals": {
         "2026-09": 13200.0,
         "2026-10": 22275.0,
-        "2026-11": 7925.0
+        "2026-11": 8300.0
       },
       "daily": {
         "2026-09-21": 1237.5,
@@ -97022,9 +98950,12 @@
         "2026-11-12": 437.5,
         "2026-11-13": 650.0,
         "2026-11-16": 775.0,
-        "2026-11-17": 2137.5,
+        "2026-11-17": 575.0,
         "2026-11-18": 125.0,
-        "2026-11-19": 150.0
+        "2026-11-19": 150.0,
+        "2026-11-23": 975.0,
+        "2026-11-24": 500.0,
+        "2026-11-25": 462.5
       }
     },
     {
@@ -97056,8 +98987,8 @@
       "unit": "h",
       "monthly": true,
       "budget": 105.0,
-      "spent": 18.33,
-      "remaining": 86.67,
+      "spent": 24.75,
+      "remaining": 80.25,
       "actuals": {
         "2026-01": 186.75,
         "2026-02": 138.59,
@@ -97069,7 +99000,7 @@
         "2026-08": 14.08,
         "2026-09": 27.51,
         "2026-10": 10.5,
-        "2026-11": 18.33
+        "2026-11": 24.75
       },
       "daily": {
         "2026-01-05": 7.67,
@@ -97247,7 +99178,12 @@
         "2026-11-12": 1.0,
         "2026-11-13": 1.0,
         "2026-11-15": 1.0,
-        "2026-11-16": 4.25
+        "2026-11-16": 5.67,
+        "2026-11-17": 0.5,
+        "2026-11-18": 0.5,
+        "2026-11-19": 0.5,
+        "2026-11-20": 2.0,
+        "2026-11-23": 1.5
       }
     },
     {
@@ -97404,13 +99340,13 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 7500.0,
-      "remaining": 7500.0,
+      "spent": 8912.5,
+      "remaining": 6087.5,
       "actuals": {
         "2026-08": 13025.0,
         "2026-09": 36762.5,
         "2026-10": 10950.0,
-        "2026-11": 7500.0
+        "2026-11": 8912.5
       },
       "daily": {
         "2026-08-10": 612.5,
@@ -97477,7 +99413,10 @@
         "2026-11-17": 1050.0,
         "2026-11-18": 125.0,
         "2026-11-19": 325.0,
-        "2026-11-20": 612.5
+        "2026-11-20": 612.5,
+        "2026-11-23": 425.0,
+        "2026-11-24": 862.5,
+        "2026-11-25": 125.0
       }
     },
     {
@@ -97488,8 +99427,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 2675.0,
-      "remaining": 12325.0,
+      "spent": 3287.5,
+      "remaining": 11712.5,
       "actuals": {
         "2026-02": 4025.0,
         "2026-03": 17650.0,
@@ -97500,7 +99439,7 @@
         "2026-08": 7200.0,
         "2026-09": 9437.5,
         "2026-10": 10600.0,
-        "2026-11": 2675.0
+        "2026-11": 3287.5
       },
       "daily": {
         "2026-02-02": 137.5,
@@ -97667,7 +99606,9 @@
         "2026-11-12": 300.0,
         "2026-11-13": 200.0,
         "2026-11-18": 500.0,
-        "2026-11-20": 375.0
+        "2026-11-20": 375.0,
+        "2026-11-24": 187.5,
+        "2026-11-25": 425.0
       }
     },
     {
@@ -97872,14 +99813,14 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 12450.0,
-      "remaining": 2550.0,
+      "spent": 19750.0,
+      "remaining": -4750.0,
       "actuals": {
         "2026-07": 15150.0,
         "2026-08": 33475.0,
         "2026-09": 25350.0,
         "2026-10": 19974.25,
-        "2026-11": 12450.0
+        "2026-11": 19750.0
       },
       "daily": {
         "2026-07-20": 500.0,
@@ -97960,10 +99901,14 @@
         "2026-11-11": 700.0,
         "2026-11-12": 500.0,
         "2026-11-13": 1100.0,
-        "2026-11-16": 300.0,
+        "2026-11-16": 1300.0,
         "2026-11-17": 300.0,
-        "2026-11-19": 1100.0,
-        "2026-11-20": 1800.0
+        "2026-11-18": 400.0,
+        "2026-11-19": 2000.0,
+        "2026-11-20": 2300.0,
+        "2026-11-23": 2000.0,
+        "2026-11-24": 1400.0,
+        "2026-11-25": 1100.0
       }
     },
     {
@@ -97974,12 +99919,12 @@
       "unit": "$",
       "monthly": false,
       "budget": 17500.0,
-      "spent": 53917.5,
-      "remaining": -36417.5,
+      "spent": 54517.5,
+      "remaining": -37017.5,
       "actuals": {
         "2026-09": 2125.0,
         "2026-10": 42012.5,
-        "2026-11": 9780.0
+        "2026-11": 10380.0
       },
       "daily": {
         "2026-09-29": 700.0,
@@ -98010,7 +99955,8 @@
         "2026-11-06": 525.0,
         "2026-11-09": 300.0,
         "2026-11-16": 300.0,
-        "2026-11-19": 150.0
+        "2026-11-19": 150.0,
+        "2026-11-25": 600.0
       },
       "before": 0.0
     },
@@ -98022,11 +99968,11 @@
       "unit": "$",
       "monthly": false,
       "budget": 15000.0,
-      "spent": 38587.5,
-      "remaining": -23587.5,
+      "spent": 44625.0,
+      "remaining": -29625.0,
       "actuals": {
         "2026-10": 2800.0,
-        "2026-11": 35787.5
+        "2026-11": 41825.0
       },
       "daily": {
         "2026-10-27": 625.0,
@@ -98046,10 +99992,14 @@
         "2026-11-13": 2262.5,
         "2026-11-15": 125.0,
         "2026-11-16": 2687.5,
-        "2026-11-17": 1650.0,
+        "2026-11-17": 3212.5,
         "2026-11-18": 9600.0,
         "2026-11-19": 3687.5,
-        "2026-11-20": 1300.0
+        "2026-11-20": 1475.0,
+        "2026-11-22": 362.5,
+        "2026-11-23": 2200.0,
+        "2026-11-24": 987.5,
+        "2026-11-25": 750.0
       },
       "before": 0.0
     },
@@ -98501,8 +100451,8 @@
       "unit": "h",
       "monthly": true,
       "budget": 100.0,
-      "spent": 79.92,
-      "remaining": 20.08,
+      "spent": 166.09,
+      "remaining": -66.09,
       "actuals": {
         "2026-01": 254.58,
         "2026-02": 131.25,
@@ -98514,7 +100464,7 @@
         "2026-08": 122.6,
         "2026-09": 147.0,
         "2026-10": 198.17,
-        "2026-11": 79.92
+        "2026-11": 166.09
       },
       "daily": {
         "2026-01-01": 32.0,
@@ -98743,11 +100693,16 @@
         "2026-11-11": 8.0,
         "2026-11-12": 1.5,
         "2026-11-13": 4.5,
-        "2026-11-16": 2.75,
-        "2026-11-17": 3.5,
+        "2026-11-16": 3.25,
+        "2026-11-17": 3.92,
         "2026-11-18": 1.5,
-        "2026-11-19": 3.5,
-        "2026-11-20": 2.75
+        "2026-11-19": 4.5,
+        "2026-11-20": 4.75,
+        "2026-11-23": 9.0,
+        "2026-11-24": 13.0,
+        "2026-11-25": 12.25,
+        "2026-11-26": 24.0,
+        "2026-11-27": 24.0
       }
     },
     {
@@ -98765,6 +100720,26 @@
       "before": 0.0
     },
     {
+      "project_id": 49683984,
+      "budget_by": "project_cost",
+      "project": "ROWE Communications",
+      "client": "ROWE",
+      "unit": "$",
+      "monthly": false,
+      "budget": 35000.0,
+      "spent": 1375.0,
+      "remaining": 33625.0,
+      "actuals": {
+        "2026-11": 1375.0
+      },
+      "daily": {
+        "2026-11-23": 125.0,
+        "2026-11-24": 937.5,
+        "2026-11-25": 312.5
+      },
+      "before": 0.0
+    },
+    {
       "project_id": 49217139,
       "budget_by": "project_cost",
       "project": "Greenbelt",
@@ -98772,11 +100747,11 @@
       "unit": "$",
       "monthly": true,
       "budget": 14875.0,
-      "spent": 5100.0,
-      "remaining": 9775.0,
+      "spent": 6900.0,
+      "remaining": 7975.0,
       "actuals": {
         "2026-10": 3250.0,
-        "2026-11": 5100.0
+        "2026-11": 6900.0
       },
       "daily": {
         "2026-10-09": 1250.0,
@@ -98790,7 +100765,10 @@
         "2026-11-16": 250.0,
         "2026-11-18": 150.0,
         "2026-11-19": 250.0,
-        "2026-11-20": 1350.0
+        "2026-11-20": 1750.0,
+        "2026-11-23": 250.0,
+        "2026-11-24": 250.0,
+        "2026-11-25": 900.0
       }
     },
     {
@@ -98801,13 +100779,13 @@
       "unit": "$",
       "monthly": true,
       "budget": 14875.0,
-      "spent": 4250.0,
-      "remaining": 10625.0,
+      "spent": 6250.0,
+      "remaining": 8625.0,
       "actuals": {
         "2026-08": 4000.0,
         "2026-09": 26775.0,
         "2026-10": 12450.0,
-        "2026-11": 4250.0
+        "2026-11": 6250.0
       },
       "daily": {
         "2026-08-18": 1050.0,
@@ -98853,8 +100831,11 @@
         "2026-11-05": 1000.0,
         "2026-11-09": 400.0,
         "2026-11-10": 250.0,
-        "2026-11-19": 1200.0,
-        "2026-11-20": 900.0
+        "2026-11-19": 1600.0,
+        "2026-11-20": 900.0,
+        "2026-11-23": 650.0,
+        "2026-11-24": 750.0,
+        "2026-11-25": 200.0
       }
     },
     {
@@ -98865,13 +100846,13 @@
       "unit": "$",
       "monthly": true,
       "budget": 14875.0,
-      "spent": 19125.0,
-      "remaining": -4250.0,
+      "spent": 20225.0,
+      "remaining": -5350.0,
       "actuals": {
         "2026-08": 1050.0,
         "2026-09": 10534.0,
         "2026-10": 7300.0,
-        "2026-11": 19125.0
+        "2026-11": 20225.0
       },
       "daily": {
         "2026-08-27": 550.0,
@@ -98911,8 +100892,11 @@
         "2026-11-13": 3350.0,
         "2026-11-16": 250.0,
         "2026-11-17": 250.0,
+        "2026-11-18": 300.0,
         "2026-11-19": 900.0,
-        "2026-11-20": 800.0
+        "2026-11-20": 1100.0,
+        "2026-11-23": 250.0,
+        "2026-11-24": 250.0
       }
     },
     {
@@ -98923,15 +100907,15 @@
       "unit": "$",
       "monthly": true,
       "budget": 17500.0,
-      "spent": 4212.5,
-      "remaining": 13287.5,
+      "spent": 4662.5,
+      "remaining": 12837.5,
       "actuals": {
         "2026-02": 187.5,
         "2026-07": 5862.5,
         "2026-08": 24087.5,
         "2026-09": 7500.0,
         "2026-10": 2650.0,
-        "2026-11": 4212.5
+        "2026-11": 4662.5
       },
       "daily": {
         "2026-02-10": 125.0,
@@ -98999,7 +100983,9 @@
         "2026-11-16": 62.5,
         "2026-11-18": 62.5,
         "2026-11-19": 275.0,
-        "2026-11-20": 300.0
+        "2026-11-20": 300.0,
+        "2026-11-24": 300.0,
+        "2026-11-25": 150.0
       }
     },
     {
@@ -99112,8 +101098,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 17500.0,
-      "spent": 1687.5,
-      "remaining": 15812.5,
+      "spent": 1987.5,
+      "remaining": 15512.5,
       "actuals": {
         "2026-01": 20712.5,
         "2026-02": 2075.0,
@@ -99123,7 +101109,7 @@
         "2026-08": 9625.0,
         "2026-09": 19950.0,
         "2026-10": 2125.0,
-        "2026-11": 1687.5
+        "2026-11": 1987.5
       },
       "daily": {
         "2026-01-05": 437.5,
@@ -99202,7 +101188,8 @@
         "2026-11-05": 150.0,
         "2026-11-10": 362.5,
         "2026-11-12": 300.0,
-        "2026-11-19": 212.5
+        "2026-11-19": 212.5,
+        "2026-11-25": 300.0
       }
     },
     {
@@ -99213,8 +101200,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 18500.0,
-      "spent": 6650.0,
-      "remaining": 11850.0,
+      "spent": 10200.0,
+      "remaining": 8300.0,
       "actuals": {
         "2026-01": 6612.5,
         "2026-02": 1337.5,
@@ -99225,7 +101212,7 @@
         "2026-08": 27425.0,
         "2026-09": 24825.0,
         "2026-10": 10600.0,
-        "2026-11": 6650.0
+        "2026-11": 10200.0
       },
       "daily": {
         "2026-01-07": 275.0,
@@ -99388,7 +101375,11 @@
         "2026-11-16": 400.0,
         "2026-11-17": 350.0,
         "2026-11-18": 500.0,
-        "2026-11-19": 1200.0
+        "2026-11-19": 1800.0,
+        "2026-11-20": 200.0,
+        "2026-11-23": 1500.0,
+        "2026-11-24": 650.0,
+        "2026-11-25": 600.0
       }
     },
     {
@@ -99505,8 +101496,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 9150.0,
-      "remaining": 850.0,
+      "spent": 9250.0,
+      "remaining": 750.0,
       "actuals": {
         "2026-01": 276.0,
         "2026-02": 6675.0,
@@ -99518,7 +101509,7 @@
         "2026-08": 8400.0,
         "2026-09": 15387.5,
         "2026-10": 4200.0,
-        "2026-11": 9150.0
+        "2026-11": 9250.0
       },
       "daily": {
         "2026-01-22": 276.0,
@@ -99644,7 +101635,8 @@
         "2026-11-11": 900.0,
         "2026-11-16": 650.0,
         "2026-11-17": 200.0,
-        "2026-11-18": 850.0
+        "2026-11-18": 850.0,
+        "2026-11-20": 100.0
       }
     },
     {
@@ -99655,8 +101647,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 18500.0,
-      "spent": 10642.25,
-      "remaining": 7857.75,
+      "spent": 14640.75,
+      "remaining": 3859.25,
       "actuals": {
         "2026-01": 25900.0,
         "2026-02": 40393.0,
@@ -99668,7 +101660,7 @@
         "2026-08": 33350.0,
         "2026-09": 19060.75,
         "2026-10": 25586.5,
-        "2026-11": 10642.25
+        "2026-11": 14640.75
       },
       "daily": {
         "2026-01-02": 137.5,
@@ -99887,11 +101879,12 @@
         "2026-11-11": 337.5,
         "2026-11-12": 962.5,
         "2026-11-13": 675.0,
-        "2026-11-16": 887.5,
-        "2026-11-17": 425.0,
-        "2026-11-18": 500.0,
-        "2026-11-19": 200.0,
-        "2026-11-20": 262.5
+        "2026-11-16": 1506.25,
+        "2026-11-17": 1100.0,
+        "2026-11-18": 1136.75,
+        "2026-11-19": 312.5,
+        "2026-11-20": 943.75,
+        "2026-11-23": 1274.25
       }
     },
     {
@@ -99902,8 +101895,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 4675.0,
-      "remaining": 5325.0,
+      "spent": 7225.0,
+      "remaining": 2775.0,
       "actuals": {
         "2026-01": 1775.0,
         "2026-02": 10450.0,
@@ -99915,7 +101908,7 @@
         "2026-08": 38100.0,
         "2026-09": 19012.5,
         "2026-10": 17725.0,
-        "2026-11": 4675.0
+        "2026-11": 7225.0
       },
       "daily": {
         "2026-01-28": 875.0,
@@ -100079,10 +102072,12 @@
         "2026-11-06": 500.0,
         "2026-11-10": 250.0,
         "2026-11-16": 250.0,
-        "2026-11-17": 1000.0,
-        "2026-11-18": 500.0,
+        "2026-11-17": 1400.0,
+        "2026-11-18": 900.0,
         "2026-11-19": 250.0,
-        "2026-11-20": 250.0
+        "2026-11-20": 250.0,
+        "2026-11-23": 400.0,
+        "2026-11-24": 1350.0
       }
     },
     {
@@ -100093,8 +102088,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 22515.0,
-      "remaining": -7515.0,
+      "spent": 25365.0,
+      "remaining": -10365.0,
       "actuals": {
         "2026-05": 10441.0,
         "2026-06": 32971.0,
@@ -100102,7 +102097,7 @@
         "2026-08": 22386.75,
         "2026-09": 27960.75,
         "2026-10": 23382.25,
-        "2026-11": 22515.0
+        "2026-11": 25365.0
       },
       "daily": {
         "2026-05-18": 1041.0,
@@ -100231,11 +102226,13 @@
         "2026-11-11": 1912.5,
         "2026-11-12": 337.5,
         "2026-11-13": 300.0,
-        "2026-11-16": 700.0,
-        "2026-11-17": 800.0,
-        "2026-11-18": 425.0,
+        "2026-11-16": 812.5,
+        "2026-11-17": 1025.0,
+        "2026-11-18": 762.5,
         "2026-11-19": 500.0,
-        "2026-11-20": 125.0
+        "2026-11-20": 1162.5,
+        "2026-11-23": 887.5,
+        "2026-11-24": 250.0
       }
     },
     {
@@ -100246,8 +102243,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 8787.5,
-      "remaining": 1212.5,
+      "spent": 11150.0,
+      "remaining": -1150.0,
       "actuals": {
         "2026-05": 6704.25,
         "2026-06": 14382.75,
@@ -100255,7 +102252,7 @@
         "2026-08": 18428.25,
         "2026-09": 10063.75,
         "2026-10": 6078.25,
-        "2026-11": 8787.5
+        "2026-11": 11150.0
       },
       "daily": {
         "2026-05-18": 816.0,
@@ -100379,7 +102376,10 @@
         "2026-11-17": 425.0,
         "2026-11-18": 1050.0,
         "2026-11-19": 2387.5,
-        "2026-11-20": 375.0
+        "2026-11-20": 375.0,
+        "2026-11-23": 650.0,
+        "2026-11-24": 750.0,
+        "2026-11-25": 962.5
       }
     },
     {
@@ -100390,8 +102390,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 12095.0,
-      "remaining": -2095.0,
+      "spent": 14932.5,
+      "remaining": -4932.5,
       "actuals": {
         "2026-05": 6371.5,
         "2026-06": 14857.75,
@@ -100399,7 +102399,7 @@
         "2026-08": 22107.0,
         "2026-09": 12375.0,
         "2026-10": 5488.75,
-        "2026-11": 12095.0
+        "2026-11": 14932.5
       },
       "daily": {
         "2026-05-18": 566.0,
@@ -100520,7 +102520,10 @@
         "2026-11-17": 2500.0,
         "2026-11-18": 1587.5,
         "2026-11-19": 125.0,
-        "2026-11-20": 900.0
+        "2026-11-20": 900.0,
+        "2026-11-23": 850.0,
+        "2026-11-24": 1062.5,
+        "2026-11-25": 925.0
       }
     },
     {
@@ -100633,8 +102636,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 22500.0,
-      "spent": 19387.5,
-      "remaining": 3112.5,
+      "spent": 21625.0,
+      "remaining": 875.0,
       "actuals": {
         "2026-01": 17925.0,
         "2026-02": 18393.75,
@@ -100646,7 +102649,7 @@
         "2026-08": 12270.0,
         "2026-09": 26232.5,
         "2026-10": 22162.5,
-        "2026-11": 19387.5
+        "2026-11": 21625.0
       },
       "daily": {
         "2026-01-05": 318.75,
@@ -100868,7 +102871,10 @@
         "2026-11-17": 2355.0,
         "2026-11-18": 1737.5,
         "2026-11-19": 1312.5,
-        "2026-11-20": 2207.5
+        "2026-11-20": 2207.5,
+        "2026-11-23": 925.0,
+        "2026-11-24": 812.5,
+        "2026-11-25": 500.0
       }
     }
   ]
