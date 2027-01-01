@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-25 22:29 UTC",
+    "generated": "2027-01-01 23:15 UTC",
     "year": 2026,
     "from": "2026-01-01",
-    "to": "2026-12-25",
+    "to": "2027-01-01",
     "people": [
       "Amber Clayton",
       "Ashley Hartman",
@@ -135,10 +135,479 @@
       "Western Freedom",
       "ibV Energy"
     ],
-    "entry_count": 15261,
-    "total_hours": 29770.9
+    "entry_count": 15328,
+    "total_hours": 30275.9
   },
   "entries": [
+    {
+      "date": "2027-01-01",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Jeremy Jones",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2027-01-01",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Jeremy Jones",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Chad Thompson",
+      "project": "ROWE Communications",
+      "client": "ROWE",
+      "hours": 0.25
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Chad Thompson",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 0.25
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Ben Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Jeremy Jones",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-30",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Chad Thompson",
+      "project": "ROWE Communications",
+      "client": "ROWE",
+      "hours": 0.25
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Ben Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Jeremy Jones",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-29",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Chad Thompson",
+      "project": "Butler County",
+      "client": "Bracewell",
+      "hours": 0.25
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Tom Schwarz",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Kate Peters",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Gillian Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Ben Kelahan",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "John Wright",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Ashley Hartman",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Joshua Hartke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Amber Clayton",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Marilyn Ihinger",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Dave D'Onofrio",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Grace Lacke",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Jeremy Jones",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
+    {
+      "date": "2026-12-28",
+      "person": "Kaylee Gibbs",
+      "project": "Ren Internal",
+      "client": "RenUSA",
+      "hours": 8.0
+    },
     {
       "date": "2026-12-25",
       "person": "Tom Schwarz",
@@ -106976,8 +107445,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 3312.5,
-      "remaining": 11687.5,
+      "spent": 0.0,
+      "remaining": 15000.0,
       "actuals": {
         "2026-06": 125.0,
         "2026-07": 6767.5,
@@ -107210,8 +107679,8 @@
       "unit": "h",
       "monthly": true,
       "budget": 44.0,
-      "spent": 18.75,
-      "remaining": 25.25,
+      "spent": 0.0,
+      "remaining": 44.0,
       "actuals": {
         "2026-01": 49.75,
         "2026-02": 28.0,
@@ -107332,13 +107801,13 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 11200.0,
-      "remaining": -1200.0,
+      "spent": 0.0,
+      "remaining": 10000.0,
       "actuals": {
         "2026-09": 13200.0,
         "2026-10": 22275.0,
         "2026-11": 8862.5,
-        "2026-12": 11200.0
+        "2026-12": 11325.0
       },
       "daily": {
         "2026-09-21": 1237.5,
@@ -107403,7 +107872,9 @@
         "2026-12-17": 62.5,
         "2026-12-20": 62.5,
         "2026-12-21": 125.0,
-        "2026-12-22": 337.5
+        "2026-12-22": 337.5,
+        "2026-12-28": 62.5,
+        "2026-12-30": 62.5
       }
     },
     {
@@ -107468,8 +107939,8 @@
       "unit": "h",
       "monthly": true,
       "budget": 105.0,
-      "spent": 23.25,
-      "remaining": 81.75,
+      "spent": 0.0,
+      "remaining": 105.0,
       "actuals": {
         "2026-01": 186.75,
         "2026-02": 138.59,
@@ -107836,8 +108307,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 4525.0,
-      "remaining": 10475.0,
+      "spent": 0.0,
+      "remaining": 15000.0,
       "actuals": {
         "2026-08": 13025.0,
         "2026-09": 36762.5,
@@ -107936,8 +108407,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 3682.5,
-      "remaining": 11317.5,
+      "spent": 0.0,
+      "remaining": 15000.0,
       "actuals": {
         "2026-02": 4025.0,
         "2026-03": 17650.0,
@@ -108141,8 +108612,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 5000.0,
-      "spent": 1200.0,
-      "remaining": 3800.0,
+      "spent": 0.0,
+      "remaining": 5000.0,
       "actuals": {
         "2026-01": 6093.75,
         "2026-02": 6112.5,
@@ -108342,8 +108813,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 24650.0,
-      "remaining": -9650.0,
+      "spent": 0.0,
+      "remaining": 15000.0,
       "actuals": {
         "2026-07": 15150.0,
         "2026-08": 33475.0,
@@ -109019,8 +109490,8 @@
       "unit": "h",
       "monthly": true,
       "budget": 100.0,
-      "spent": 255.34,
-      "remaining": -155.34,
+      "spent": 40.0,
+      "remaining": 60.0,
       "actuals": {
         "2026-01": 254.58,
         "2026-02": 131.25,
@@ -109033,7 +109504,8 @@
         "2026-09": 147.0,
         "2026-10": 198.17,
         "2026-11": 171.09,
-        "2026-12": 159.34
+        "2026-12": 255.34,
+        "2027-01": 24.0
       },
       "daily": {
         "2026-01-01": 32.0,
@@ -109292,7 +109764,12 @@
         "2026-12-22": 13.0,
         "2026-12-23": 24.0,
         "2026-12-24": 24.0,
-        "2026-12-25": 24.0
+        "2026-12-25": 24.0,
+        "2026-12-28": 24.0,
+        "2026-12-29": 24.0,
+        "2026-12-30": 24.0,
+        "2026-12-31": 24.0,
+        "2027-01-01": 24.0
       }
     },
     {
@@ -109317,11 +109794,11 @@
       "unit": "$",
       "monthly": false,
       "budget": 35000.0,
-      "spent": 15737.5,
-      "remaining": 19262.5,
+      "spent": 15862.5,
+      "remaining": 19137.5,
       "actuals": {
         "2026-11": 2325.0,
-        "2026-12": 13412.5
+        "2026-12": 13537.5
       },
       "daily": {
         "2026-11-23": 125.0,
@@ -109345,7 +109822,9 @@
         "2026-12-19": 62.5,
         "2026-12-20": 125.0,
         "2026-12-21": 500.0,
-        "2026-12-22": 350.0
+        "2026-12-22": 350.0,
+        "2026-12-29": 62.5,
+        "2026-12-30": 62.5
       },
       "before": 0.0
     },
@@ -109357,8 +109836,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 14875.0,
-      "spent": 8462.5,
-      "remaining": 6412.5,
+      "spent": 0.0,
+      "remaining": 14875.0,
       "actuals": {
         "2026-10": 3250.0,
         "2026-11": 8050.0,
@@ -109403,8 +109882,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 14875.0,
-      "spent": 9250.0,
-      "remaining": 5625.0,
+      "spent": 0.0,
+      "remaining": 14875.0,
       "actuals": {
         "2026-08": 4000.0,
         "2026-09": 26775.0,
@@ -109486,8 +109965,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 14875.0,
-      "spent": 9500.0,
-      "remaining": 5375.0,
+      "spent": 0.0,
+      "remaining": 14875.0,
       "actuals": {
         "2026-08": 1050.0,
         "2026-09": 10534.0,
@@ -109565,8 +110044,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 17500.0,
-      "spent": 9262.5,
-      "remaining": 8237.5,
+      "spent": 0.0,
+      "remaining": 17500.0,
       "actuals": {
         "2026-02": 187.5,
         "2026-07": 5862.5,
@@ -109771,8 +110250,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 17500.0,
-      "spent": 762.5,
-      "remaining": 16737.5,
+      "spent": 0.0,
+      "remaining": 17500.0,
       "actuals": {
         "2026-01": 20712.5,
         "2026-02": 2075.0,
@@ -109905,8 +110384,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 18500.0,
-      "spent": 9275.0,
-      "remaining": 9225.0,
+      "spent": 0.0,
+      "remaining": 18500.0,
       "actuals": {
         "2026-01": 6612.5,
         "2026-02": 1337.5,
@@ -110219,8 +110698,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 3200.0,
-      "remaining": 6800.0,
+      "spent": 0.0,
+      "remaining": 10000.0,
       "actuals": {
         "2026-01": 276.0,
         "2026-02": 6675.0,
@@ -110381,8 +110860,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 18500.0,
-      "spent": 28136.75,
-      "remaining": -9636.75,
+      "spent": 0.0,
+      "remaining": 18500.0,
       "actuals": {
         "2026-01": 25900.0,
         "2026-02": 40393.0,
@@ -110646,8 +111125,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 13800.0,
-      "remaining": -3800.0,
+      "spent": 0.0,
+      "remaining": 10000.0,
       "actuals": {
         "2026-01": 1775.0,
         "2026-02": 10450.0,
@@ -110861,8 +111340,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 15000.0,
-      "spent": 9639.5,
-      "remaining": 5360.5,
+      "spent": 0.0,
+      "remaining": 15000.0,
       "actuals": {
         "2026-05": 10441.0,
         "2026-06": 32971.0,
@@ -111032,8 +111511,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 6057.5,
-      "remaining": 3942.5,
+      "spent": 0.0,
+      "remaining": 10000.0,
       "actuals": {
         "2026-05": 6704.25,
         "2026-06": 14382.75,
@@ -111194,8 +111673,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 10000.0,
-      "spent": 6625.0,
-      "remaining": 3375.0,
+      "spent": 0.0,
+      "remaining": 10000.0,
       "actuals": {
         "2026-05": 6371.5,
         "2026-06": 14857.75,
@@ -111352,8 +111831,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 4000.0,
-      "spent": 625.0,
-      "remaining": 3375.0,
+      "spent": 0.0,
+      "remaining": 4000.0,
       "actuals": {
         "2026-02": 2875.0,
         "2026-03": 2725.0,
@@ -111458,8 +111937,8 @@
       "unit": "$",
       "monthly": true,
       "budget": 22500.0,
-      "spent": 12762.5,
-      "remaining": 9737.5,
+      "spent": 0.0,
+      "remaining": 22500.0,
       "actuals": {
         "2026-01": 17925.0,
         "2026-02": 18393.75,
